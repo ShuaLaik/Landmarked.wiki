@@ -9,7 +9,7 @@ Doneday is a clone of Monday.com - a project management application that allows 
 - Users will be able to use a demo login to get full access to the site instead of having to create an account
 - Error messages will be displayed if any invalid input is provided during the sign up or sign in process. Errors will not persist past that page.
 - Users will not have access to the main site functionality without signing in, there will be no public view
-### 3. Landmark CRUD (1 day)
+### 3. Quest CRUD (1 day)
 - Users will be able to create and read landmarks
 - Update and destroy limited to admin privileges 
 ### 4. Entry CRUD (1 day)
