@@ -20,7 +20,7 @@ Doneday is a clone of Monday.com - a project management application that allows 
 - Unique landmarks will be added based on Google API data
 - User will have an interactive map that displays (tracks) the visited Landmarks 
 ### 6. User Profile Page (1 day)
-- Will have a map displaying visited landmarks
+- Will have a map displaying visited landmarks, sidebar of corresponding entry content
 - Description of traveler (bio), and profile picture
 - (Potential Bonus) Badges
 - Friends/Follow/Fellow Travelers list
