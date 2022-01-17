@@ -4,4 +4,4 @@ Welcome to the Landmarked wiki!
 - [Schema](https://github.com/ShuaLaik/Landmarked/wiki/Schema)
 - [Backend Routes](https://github.com/ShuaLaik/Landmarked/wiki/Backend-Routes)
 - [Sample State](https://github.com/ShuaLaik/Landmarked/wiki/Frontend-Routes)
-- [Frontend Routes]()
+- [Frontend Routes](https://github.com/ShuaLaik/Landmarked/wiki/Frontend-Routes)
