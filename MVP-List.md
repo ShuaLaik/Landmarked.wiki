@@ -10,11 +10,16 @@ Doneday is a clone of Monday.com - a project management application that allows 
 - Error messages will be displayed if any invalid input is provided during the sign up or sign in process. Errors will not persist past that page.
 - Users will not have access to the main site functionality without signing in, there will be no public view
 ### 3. Landmark CRUD (1 day)
-- 
+- Users will be able to create, read, (update and destroy?) landmarks
 ### 4. Entry CRUD (1 day)
-- 
+- Users will be able to create, read, update and destroy "entry(s)" on their profile page
+- Entry(s) will be displayed on ----
 ### 5. Google Maps Integration (1 day)
-- 
+- Unique landmarks will be added based on Google API data
+- User will have an interactive map that displays (tracks) the visited Landmarks 
 ### 6. User Profile Page (1 day)
-- 
+- Will have a map displaying visited landmarks
+- Description of traveler (bio), and profile picture
+- (Potential Bonus) Badges
+- Friends/Follow/Fellow Travelers list
 ### 7. Production README (0.5 days)
