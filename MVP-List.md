@@ -15,6 +15,7 @@ Doneday is a clone of Monday.com - a project management application that allows 
 ### 4. Entry CRUD (1 day)
 - Users will be able to create, read, update and destroy "entry(s)" on their profile page
 - Entry(s) will be displayed on ----
+// tentatively combining landmarks and entrys to one, adding quests as CRUD instead
 ### 5. Google Maps Integration (1 day)
 - Unique landmarks will be added based on Google API data
 - User will have an interactive map that displays (tracks) the visited Landmarks 
