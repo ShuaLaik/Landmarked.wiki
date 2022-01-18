@@ -58,10 +58,31 @@ Schema
 
 ## `followers`
 ```
-
+    user_id: {
+        type: Number,
+        required: true
+    },
+    followers: {
+        type: Array,
+        required: true
+    }
 ```
 
 ## `quests`
 ```
-
-```
+    creator: {
+        type: String,
+        required: true
+    },
+    name: {  
+        type: String,
+        required: true
+    },
+    locations: {  
+        type: Array,
+        required: true
+    },
+    description: {  
+        type: String,
+        required: true
+    }
