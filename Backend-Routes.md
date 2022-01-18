@@ -19,8 +19,12 @@
 - `DELETE /api/entries/:id` - deletes an entry
 
 ### `quests` 
-- `GET /api/quests/location/:location_id`
+- `GET /api/quests/user/:user_id
+- `POST /api/quests` - users can create a quest
+- `PATCH /api/quests/:id` - users can edit a quest
+- `DELETE /api/quests/:id` - users can delete a quest
 
-### `followers`
-- `GET /api/followers/user/:user_id` - returns all followers for a given user 
-- `POST /api/followers` - adds a follower to the current users followed list
+### `follows`
+- `GET /api/follows/user/:followee_id` - returns all followers for a given user 
+- `POST /api/follows` - creates a follow (follower and followee ids are sent in data object
+- `DELETE /api/follows/:id` - deletes a follow
