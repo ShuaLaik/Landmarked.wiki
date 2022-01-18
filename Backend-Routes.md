@@ -23,4 +23,4 @@
 
 ### `followers`
 - `GET /api/followers/user/:user_id` - returns all followers for a given user 
-- `POST /api/followers - adds a follower to the current users followed list
+- `POST /api/followers` - adds a follower to the current users followed list
