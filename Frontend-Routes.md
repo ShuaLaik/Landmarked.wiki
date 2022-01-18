@@ -2,7 +2,7 @@
 
 When logged out: 
 
-`/` - splash page
+- `/` - splash page
 
 When logged in:
 
