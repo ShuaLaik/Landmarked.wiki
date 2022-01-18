@@ -56,12 +56,12 @@
 
 ## `followers`
 ```
-    user_id: {
+    follower_id: {
         type: Number,
         required: true
     },
-    followers: {
-        type: Array,
+    followee_id: {
+        type: Number,
         required: true
     }
 ```
