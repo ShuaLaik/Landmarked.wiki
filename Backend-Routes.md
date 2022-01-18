@@ -19,7 +19,7 @@
 - `DELETE /api/entries/:id` - deletes an entry
 
 ### `quests` 
-- `GET /api/quests/location/:location_id
+- `GET /api/quests/location/:location_id`
 
 ### `followers`
 - `GET /api/followers/user/:user_id` - returns all followers for a given user 
