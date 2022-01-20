@@ -1,6 +1,7 @@
 Welcome to the Landmarked wiki!
 
-Doneday is a clone of Monday.com - a project management application that allows teams to keep track of projects, split projects into task lists, assign tasks to specific team members, assign due dates to tasks, and update the status of each individual task. 
+Landmarked is a travel journal that allows users to record and view the places that they've visited
+
 # MVP List
 ### 1. Hosting on Heroku (0.5 days)
 ### 2. Splash/Authentication (0.5 days)
@@ -9,9 +10,9 @@ Doneday is a clone of Monday.com - a project management application that allows 
 - Users will be able to use a demo login to get full access to the site instead of having to create an account
 - Error messages will be displayed if any invalid input is provided during the sign up or sign in process. Errors will not persist past that page.
 - Users will not have access to the main site functionality without signing in, there will be no public view
-### 3. Quest CRUD (1 day)
-- Quests can be completed by visiting a specific collection of locations
-- Users will be able to create, read, edit and delete quests
+### 3. Trip CRUD (1 day)
+- Trips can be created and individual entries can be added to a given trip
+- Users will be able to create, read, edit and delete trips
 ### 4. Entry CRUD (1 day)
 - An entry is a post created by a user when they visit a location.
 - Users will be able to create, read, update and destroy entries on their profile page
